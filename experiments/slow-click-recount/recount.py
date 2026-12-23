@@ -116,24 +116,23 @@ def turned(p, mark):
     return len(real), p["out"][real].sum(), p["e"][real].sum(), score
 
 
-def combine(parts):
+def combine(parts, size=10000):
     """Exact chance that independent turns reach the real score."""
-    size = 10000
-    dist, low, goal = np.ones(1), 0, 0
-    for *_, s in parts:
-        k = np.round(s * size).astype(int)
-        h = np.bincount(k - k.min()) / len(k)
-        n = len(dist) + len(h) - 1
-        f = np.fft.irfft(np.fft.rfft(dist, 1 << n.bit_length()) * np.fft.rfft(h, 1 << n.bit_length()), 1 << n.bit_length())
-        dist, low, goal = np.maximum(f[:n], 0), low + k.min(), goal + k[0]
+    ks = [np.round(p[3] * size).astype(int) for p in parts]
+    low, goal = sum(k.min() for k in ks), sum(k[0] for k in ks)
+    n = 1 + sum(int(np.ptp(k)) for k in ks)
+    full = 1 << n.bit_length()
+    f = 1
+    for k in ks:
+        f = f * np.fft.rfft(np.bincount(k - k.min()) / len(k), full)
     slack = len(parts)  # rounding of each whale
-    return min(1.0, dist[max(0, goal - low - slack):].sum())
+    return min(1.0, np.fft.irfft(f, full)[max(0, goal - low - slack):n].sum())
 
 
-def score(P, marks, leave=None):
+def score(P, marks, leave=None, size=10000):
     parts = [turned(P[w], marks[w]) for w in WHALES if w != leave]
     n, seen, exp = (sum(p[i] for p in parts) for i in range(3))
-    return n, seen, exp, combine(parts), [(p[0], p[1], p[2]) for p in parts]
+    return n, seen, exp, combine(parts, size), [(p[0], p[1], p[2]) for p in parts]
 
 
 def mark(P, seconds):
@@ -163,7 +162,7 @@ def tables_only(tables, ends):
         got = []
         for _ in range(1000):
             marks = {w: rng.random(len(P[w]["rows"])) < np.where(tables[w]["rc"][P[w]["rows"]] > 6, click, silent) for w in WHALES}
-            got.append(score(P, marks)[:4])
+            got.append(score(P, marks, size=1000)[:4])
         g = np.array(got)
         print(f"C2 {name}: {np.mean(g[:, 3] < .05):.3f} of 1000 worlds below .05; "
               f"mean cases {g[:, 0].mean():.1f}, seen {g[:, 1].mean():.1f}, expected {g[:, 2].mean():.1f}")
@@ -225,7 +224,7 @@ def main():
     for w in WHALES:
         say("B5 without " + w, score(P, mark(P, S), leave=w))
     rng = np.random.default_rng(20261223)
-    got = np.array([score(P, mark(P, seconds("draw", rng=rng)))[:4] for _ in range(2000)])
+    got = np.array([score(P, mark(P, seconds("draw", rng=rng)), size=1000)[:4] for _ in range(2000)])
     print(f"B1 draws below .05: {np.mean(got[:, 3] < .05):.3f}; median chance {np.median(got[:, 3]):.4f}; "
           f"5-95% {np.quantile(got[:, 3], .05):.4f}-{np.quantile(got[:, 3], .95):.4f}; seen {np.bincount(got[:, 1].astype(int))}")
     for name, k in (("clock alone", dict(how="clock")), ("limit 10 m", dict(how="depth", limit=10.)), ("limit 20 m", dict(how="depth", limit=20.)),

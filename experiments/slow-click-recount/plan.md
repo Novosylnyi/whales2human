@@ -53,3 +53,7 @@ If worlds of C2 pass clearly more often than the control, then passing rule A ca
 One of: reproduced and firm; reproduced but fragile; not reproduced. With it the result of C, whichever way each comes out. No separate PR and no comment on #2258.
 
 If the drawing cannot be obtained, A, B and C1 stay **open**, and only the counts that need the tables alone are handed over (dives, moments, baseline, C2). No slow click will be guessed or taken from T-2258's output.
+
+## Note before any score
+
+23 December 2026. No output had been printed yet. The exact chance took too long for the 1,000 worlds of C2 and the 2,000 draws of B1. There, and only there, scores are rounded to 0.001 instead of 0.0001. The literal recount and all fixed variants keep 0.0001.

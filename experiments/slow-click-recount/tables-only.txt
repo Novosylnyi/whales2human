@@ -1,0 +1,11 @@
+No drawing: the end of the drawn curve is not applied and no slow click is scored.
+whale, dives, moments, hunts again after clicking and after silent moments
+sw05_196a  34  126  58/86.0  1/40.0
+sw05_199a  37  154  93/147.0  0/7.0
+sw05_199b  16  159  74/108.0  0/51.0
+sw05_199c  15  139  58/93.0  0/46.0
+sw10_147a  23  160  59/123.0  1/37.0
+sw10_149a  25  160  65/140.0  0/20.0
+all  407/697 clicking, 2/201 silent
+C2 marks follow silence only: 0.365 of 1000 worlds below .05; mean cases 27.5, seen 4.7, expected 6.9
+C2 control, one rate: 0.058 of 1000 worlds below .05; mean cases 28.4, seen 14.1, expected 13.4
