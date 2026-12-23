@@ -34,3 +34,5 @@
    foresee 30%, spread 0.2: crowding as low 0.033; on time 2.11, off 1.28, on over off 1.68 (1.10 to 2.42), as low as the real 1.01: 0.007
    foresee 20%, spread 0.2: crowding as low 0.153; on time 1.76, off 1.20, on over off 1.46 (0.92 to 2.19), as low as the real 1.01: 0.047
    foresee 10%, spread 0.2: crowding as low 0.343; on time 1.41, off 1.15, on over off 1.23 (0.78 to 1.84), as low as the real 1.01: 0.217
+7. Does A give way? Then B's starts gather before the due time. All empty rounds, 400 slid worlds
+   21 in the quarter second before, 30 after; slid 15.4 and 15.2; as many more before: 0.955

@@ -61,7 +61,7 @@ Planned checks are marked P. The rest came after the score ([after.txt](../../ex
 | Foreseeing with a spread of 0.2 s | 30% aimed: 3.3% of worlds as low, 20%: 15% | **A loose aim is excluded less firmly** |
 | **P. Time reversed** | main 0.62, all empty rounds **0.72 against 1.42 forward** | **A loose end** |
 
-**The loose end.** In all empty rounds B's starts lean to the due time forward in time and not backward (p .017 against slid whales, chosen after the score, one of many looks). The surplus sits in rounds where B was due by its own beat too (32 starts at the due time, 38 beside it). A shared beat should look alike both ways. A whale that gives way when another calls first could do this, and so could a little foreseeing. We cannot tell.
+**The loose end.** In all empty rounds B's starts lean to the due time forward in time and not backward (p .017 against slid whales, chosen after the score, one of many looks). The surplus sits in rounds where B was due by its own beat too (32 starts at the due time, 38 beside it). A shared beat should look alike both ways. A whale that gives way when another calls first is an unlikely cause: then B's starts would gather *before* the due time, and 21 lie in the quarter second before it and 30 after. A little foreseeing would fit, and so would chance.
 
 A [second program](../../experiments/foreseen-start/check.py) with no shared code gives the same 288, 406 and 1,519 rounds, the same starts and p .16, .06 and .28. The same agent wrote both, so it checks the arithmetic and not the design.
 

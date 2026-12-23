@@ -125,6 +125,19 @@ def main(root):
                   f"{x[:, 1].sum() / x[:, 2].sum():.2f}, off {x[:, 3].sum() / x[:, 4].sum():.2f}, on over off "
                   f"{np.median(r):.2f} ({np.percentile(r, 2.5):.2f} to {np.percentile(r, 97.5):.2f}), "
                   f"as low as the real {seen:.2f}: {np.mean(r <= seen):.3f}", flush=True)
+    print("7. Does A give way? Then B's starts gather before the due time. All empty rounds, 400 slid worlds")
+
+    def halves(cs):
+        n = np.zeros(2)
+        for c in cs:
+            for B, e, vac, due, q in S.rounds(c):
+                if vac:
+                    n += np.histogram([x - e for x in q], bins=[-S.CENTRE, 0, S.CENTRE])[0]
+        return n
+    r = np.random.default_rng(1)
+    x, y = halves(allc), np.array([halves(S.world(r, allc, "none", 0)) for _ in range(400)])
+    print(f"   {x[0]:.0f} in the quarter second before, {x[1]:.0f} after; slid {y[:, 0].mean():.1f} and "
+          f"{y[:, 1].mean():.1f}; as many more before: {np.mean(y[:, 0] - y[:, 1] >= x[0] - x[1]):.3f}")
 
 
 if __name__ == "__main__":
