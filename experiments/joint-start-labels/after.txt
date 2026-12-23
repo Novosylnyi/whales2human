@@ -1,0 +1,55 @@
+How far apart are two codas of one wearer in pulse interval (next own coda, within 10 s)?
+  n 904 quantiles 50, 90, 95, 97.5%: [0.008 0.05  0.083 0.237]
+  real near pairs, quartiles [0.091 0.183 0.506]  shifted [0.067 0.192 0.458]
+
+Near pairs by difference in pulse interval, echo-like ones included
+  0 to 0.025 ms                                 6 /   5.14 = 1.17 (0.00 to 1.47)   without sw061b 1 / 2.02
+  0.025 to 0.05 ms                              5 /   4.49 = 1.11 (0.00 to 1.77)   without sw061b 2 / 2.23
+  0.05 to 0.1 ms                               22 /   6.63 = 3.32 (2.11 to 5.20)   without sw061b 15 / 3.34
+  0.1 to 0.2 ms                                27 /   8.41 = 3.21 (1.71 to 4.97)   without sw061b 22 / 5.91
+  0.2 to 0.4 ms                                24 /   9.65 = 2.49 (0.92 to 4.52)   without sw061b 12 / 5.42
+  0.4 to 9 ms                                  28 /  13.58 = 2.06 (1.34 to 3.40)   without sw061b 10 / 4.41
+  0 to 0.05 ms, not echo-like                   9 /   8.86 = 1.02 (0.00 to 1.28)   without sw061b 3 / 4.00
+
+Near pairs by the closest two clicks of the two codas
+  0 to 1 ms                                     0 /   2.62 = 0.00 (0.00 to 0.00)   without sw061b 0 / 1.38
+  1 to 5 ms                                     8 /   8.48 = 0.94 (0.49 to 2.13)   without sw061b 6 / 4.42
+  5 to 10 ms                                   13 /   7.93 = 1.64 (0.74 to 4.33)   without sw061b 10 / 3.95
+  10 to 20 ms                                  25 /  10.49 = 2.38 (1.62 to 4.45)   without sw061b 16 / 5.11
+  20 to 33 ms                                  24 /   7.93 = 3.03 (1.90 to 4.69)   without sw061b 11 / 3.66
+  33 to 60 ms                                  32 /   8.18 = 3.91 (2.41 to 4.96)   without sw061b 13 / 3.48
+  60 to 9000 ms                                14 /   2.72 = 5.14 (3.15 to 7.48)   without sw061b 9 / 1.56
+  all, shifted pairs under 1 ms left out      116 /  45.74 = 2.54 (2.18 to 3.62)   without sw061b 65 / 22.17
+  10 to 33 ms, not echo-like                   44 /  17.57 = 2.50 (1.88 to 4.38)   without sw061b 25 / 8.30
+
+Same number of clicks or not
+  same                                         68 /  28.95 = 2.35 (1.79 to 3.59)   without sw061b 46 / 16.29
+  different                                    48 /  19.41 = 2.47 (1.92 to 3.43)   without sw061b 19 / 7.27
+
+The table holds impossible pulse intervals. Only clear ones on both sides, echo-like pairs never
+  33 of 116 pairs have no clear interval for the other voice
+  planted splits whose halves differ by more than 0.042, 0.083, 0.10 ms: 0.025 0.013 0.011
+  both clear, more than 0.042 ms apart         66 /  25.31 = 2.61 (1.95 to 4.24)   without sw061b 46 / 13.69
+  both clear, more than 0.083 ms apart         51 /  20.73 = 2.46 (1.71 to 4.51)   without sw061b 37 / 11.37
+  both clear, more than 0.1 ms apart           46 /  18.79 = 2.45 (1.74 to 4.20)   without sw061b 32 / 10.33
+  both clear, more than 0.15 ms apart          33 /  15.21 = 2.17 (1.43 to 4.09)   without sw061b 20 / 7.82
+  both clear, more than 0.237 ms apart         16 /   9.31 = 1.72 (0.45 to 4.86)   without sw061b 9 / 3.85
+  both clear, at most 0.083 ms apart           27 /  12.89 = 2.10 (1.00 to 2.88)   without sw061b 13 / 5.93
+  no clear interval                            34 /  13.75 = 2.47 (1.28 to 3.75)   without sw061b 13 / 5.54
+
+Planted splits certified by a gap limit, and the ratio with that limit
+  10 ms, splits certified 0.025                18 /  17.43 = 1.03 (0.57 to 2.49)   without sw061b 14 / 9.08
+  20 ms, splits certified 0.028                40 /  27.38 = 1.46 (0.95 to 3.03)   without sw061b 29 / 13.92
+  25 ms, splits certified 0.031                46 /  30.82 = 1.49 (1.03 to 3.04)   without sw061b 32 / 15.52
+  30 ms, splits certified 0.037                54 /  33.57 = 1.61 (1.17 to 3.01)   without sw061b 35 / 16.75
+  33 ms, splits certified 0.056                62 /  35.00 = 1.77 (1.35 to 3.14)   without sw061b 39 / 17.38
+
+Is the shortage of tight gaps a sign of splits? The same table for pairs that cannot be splits:
+clear intervals more than 0.10 ms apart, not echo-like
+  0 to 10 ms                                    7 /   7.21 = 0.97 (0.00 to 3.23)   without sw061b 7 / 4.32
+  10 to 33 ms                                  28 /   7.43 = 3.77 (2.35 to 6.58)   without sw061b 18 / 3.98
+  33 to 9000 ms                                11 /   4.14 = 2.66 (1.41 to 5.42)   without sw061b 7 / 2.02
+starts 0.15 to 0.5 s apart
+  0 to 10 ms                                   38 /  32.95 = 1.15 (0.78 to 1.99)   without sw061b 24 / 15.95
+  10 to 33 ms                                  80 /  41.04 = 1.95 (1.56 to 2.43)   without sw061b 37 / 19.24
+  33 to 9000 ms                                75 /  39.09 = 1.92 (1.63 to 2.30)   without sw061b 39 / 20.00
