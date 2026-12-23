@@ -1,0 +1,27 @@
+chance of joint starts, pairs 48.4
+no link                                      joint 1.08  crowding 0.81 (0.40 to 1.39)  starts 47
+answer, share 0.30                           joint 0.76  crowding 0.88 (0.45 to 1.52)  starts 51
+yield, share 0.50                            joint 0.53  crowding 0.96 (0.57 to 1.54)  starts 70
+yield, share 1.00                            joint 0.00  crowding 1.00 (0.57 to 1.65)  starts 66
+together, spread 0.10 s, share 0.20          joint 2.48  crowding 0.84 (0.42 to 1.47)  starts 52
+foresee, spread 0.10 s, share 1.00           joint 1.74  crowding 3.75 (2.56 to 5.78)  starts 99
+    above the no-link range in 100%
+foresee, spread 0.10 s, share 0.50           joint 1.59  crowding 3.07 (2.04 to 4.89)  starts 83
+    above the no-link range in 100%
+foresee, spread 0.10 s, share 0.30           joint 1.41  crowding 2.31 (1.51 to 3.85)  starts 72
+    above the no-link range in 99%
+foresee, spread 0.10 s, share 0.20           joint 1.31  crowding 1.94 (1.18 to 3.24)  starts 64
+    above the no-link range in 90%
+foresee, spread 0.10 s, share 0.10           joint 1.21  crowding 1.41 (0.80 to 2.44)  starts 57
+    above the no-link range in 52%
+together, spread 0.20 s, share 0.33          joint 2.42  crowding 0.88 (0.46 to 1.53)  starts 54
+foresee, spread 0.20 s, share 1.00           joint 1.64  crowding 2.46 (1.68 to 3.59)  starts 101
+    above the no-link range in 100%
+foresee, spread 0.20 s, share 0.50           joint 1.52  crowding 2.15 (1.42 to 3.23)  starts 84
+    above the no-link range in 98%
+foresee, spread 0.20 s, share 0.30           joint 1.36  crowding 1.77 (1.11 to 2.89)  starts 72
+    above the no-link range in 86%
+foresee, spread 0.20 s, share 0.20           joint 1.28  crowding 1.57 (0.90 to 2.58)  starts 65
+    above the no-link range in 67%
+foresee, spread 0.20 s, share 0.10           joint 1.19  crowding 1.23 (0.67 to 2.11)  starts 57
+    above the no-link range in 31%
