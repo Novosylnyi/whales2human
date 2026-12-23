@@ -1,0 +1,108 @@
+=== planted roll 0
+PLANNED SCORE sets 69 of 69
+turn      +0.022 SD (-0.288 to +0.446) p 0.8676
+roll      +0.022 SD (-0.288 to +0.446) p 0.8676
+depth     -0.073 SD (-0.557 to +0.295) p 0.5800
+effort    +0.153 SD (-0.027 to +0.386) p 0.2594
+COMBINED  +0.031 SD (-0.132 to +0.252) p 0.6949
+  sw061b n 26 combined -0.069
+  sw078a n  1 combined -0.602
+  sw085a n 10 combined +0.444
+  sw090a n  4 combined +0.111
+  sw091a n  4 combined +0.200
+  sw097a n  1 combined +0.442
+  sw100b n  6 combined -0.179
+  sw103a n  6 combined +0.461
+  sw106a n  2 combined -0.552
+  sw115b n  1 combined +0.365
+  sw133a n  7 combined -0.140
+  sw134a n  1 combined -1.565
+without sw061b
+turn      +0.175 SD (-0.369 to +0.538) p 0.2765
+roll      +0.175 SD (-0.369 to +0.538) p 0.2765
+depth     -0.216 SD (-0.700 to +0.425) p 0.2081
+effort    +0.231 SD (-0.085 to +0.440) p 0.1698
+COMBINED  +0.091 SD (-0.206 to +0.299) p 0.3555
+  sw078a n  1 combined -0.602
+  sw085a n 10 combined +0.444
+  sw090a n  4 combined +0.111
+  sw091a n  4 combined +0.200
+  sw097a n  1 combined +0.442
+  sw100b n  6 combined -0.179
+  sw103a n  6 combined +0.461
+  sw106a n  2 combined -0.552
+  sw115b n  1 combined +0.365
+  sw133a n  7 combined -0.140
+  sw134a n  1 combined -1.565
+CHECK 6 s earlier sets 69 of 69
+turn      +0.102 SD (-0.148 to +0.344) p 0.4495
+roll      +0.102 SD (-0.148 to +0.344) p 0.4495
+depth     -0.127 SD (-0.364 to +0.234) p 0.3311
+effort    -0.174 SD (-0.570 to +0.007) p 0.2336
+COMBINED  -0.024 SD (-0.155 to +0.077) p 0.7639
+  sw061b n 26 combined +0.042
+  sw078a n  1 combined +1.053
+  sw085a n 10 combined -0.270
+  sw090a n  4 combined -0.034
+  sw091a n  4 combined +0.060
+  sw097a n  1 combined +0.280
+  sw100b n  6 combined +0.089
+  sw103a n  6 combined -0.240
+  sw106a n  2 combined -0.020
+  sw115b n  1 combined -0.942
+  sw133a n  7 combined -0.046
+  sw134a n  1 combined +0.713
+=== planted roll 40
+PLANNED SCORE sets 69 of 69
+turn      +10.844 SD (+9.193 to +13.088) p 0.0001
+roll      +10.859 SD (+9.205 to +13.109) p 0.0001
+depth     -0.073 SD (-0.557 to +0.295) p 0.5800
+effort    +1.025 SD (+0.799 to +1.186) p 0.0001
+COMBINED  +5.664 SD (+4.808 to +6.769) p 0.0001
+  sw061b n 26 combined +5.503
+  sw078a n  1 combined +3.794
+  sw085a n 10 combined +6.296
+  sw090a n  4 combined +5.137
+  sw091a n  4 combined +4.196
+  sw097a n  1 combined +13.401
+  sw100b n  6 combined +3.412
+  sw103a n  6 combined +8.510
+  sw106a n  2 combined +5.067
+  sw115b n  1 combined +4.309
+  sw133a n  7 combined +4.429
+  sw134a n  1 combined +13.264
+without sw061b
+turn      +11.128 SD (+8.746 to +13.880) p 0.0001
+roll      +11.144 SD (+8.757 to +13.902) p 0.0001
+depth     -0.216 SD (-0.700 to +0.425) p 0.2081
+effort    +0.989 SD (+0.702 to +1.238) p 0.0001
+COMBINED  +5.761 SD (+4.563 to +7.178) p 0.0001
+  sw078a n  1 combined +3.794
+  sw085a n 10 combined +6.296
+  sw090a n  4 combined +5.137
+  sw091a n  4 combined +4.196
+  sw097a n  1 combined +13.401
+  sw100b n  6 combined +3.412
+  sw103a n  6 combined +8.510
+  sw106a n  2 combined +5.067
+  sw115b n  1 combined +4.309
+  sw133a n  7 combined +4.429
+  sw134a n  1 combined +13.264
+CHECK 6 s earlier sets 69 of 69
+turn      +0.357 SD (+0.036 to +0.966) p 0.1006
+roll      +0.357 SD (+0.036 to +0.966) p 0.1004
+depth     -0.127 SD (-0.364 to +0.234) p 0.3311
+effort    -0.147 SD (-0.465 to +0.013) p 0.3129
+COMBINED  +0.110 SD (-0.065 to +0.377) p 0.3762
+  sw061b n 26 combined +0.041
+  sw078a n  1 combined -0.047
+  sw085a n 10 combined +0.052
+  sw090a n  4 combined -0.481
+  sw091a n  4 combined +0.078
+  sw097a n  1 combined +0.280
+  sw100b n  6 combined -0.043
+  sw103a n  6 combined +1.034
+  sw106a n  2 combined -0.083
+  sw115b n  1 combined -0.942
+  sw133a n  7 combined +0.264
+  sw134a n  1 combined +0.713

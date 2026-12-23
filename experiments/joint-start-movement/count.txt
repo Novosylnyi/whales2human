@@ -1,0 +1,15 @@
+sw061b joint 28 lone 111 matched 26
+sw078a joint 1 lone 30 matched 1
+sw085a joint 10 lone 81 matched 10
+sw090a joint 10 lone 80 matched 4
+sw091a joint 4 lone 31 matched 4
+sw097a joint 1 lone 8 matched 1
+sw100b joint 6 lone 26 matched 6
+sw103a joint 7 lone 21 matched 6
+sw106a joint 2 lone 30 matched 2
+sw114b joint 0 lone 13 matched 0
+sw115b joint 1 lone 2 matched 1
+sw119a joint 0 lone 49 matched 0
+sw133a joint 7 lone 21 matched 7
+sw134a joint 1 lone 6 matched 1
+matched joint starts 69 dates 12
