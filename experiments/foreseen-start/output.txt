@@ -1,0 +1,15 @@
+joint starts 116, chance 48.4, ratio 2.40
+main    rounds 288  centre 19  beside 34  crowding 1.12 (0.59 to 2.60)  slid 0.83  p 0.1778
+vacant  rounds 406  centre 51  beside 72  crowding 1.42 (0.77 to 1.96)  slid 1.00  p 0.0639
+all     rounds 1519  centre 188  beside 345  crowding 1.09 (0.97 to 1.23)  slid 1.02  p 0.2557
+main by date: 16-04-2014 1/2, 24-04-2014 0/0, 29-04-2014 0/0, 02-03-2015 8/18, 19-03-2015 0/2, 26-03-2015 3/3, 31-03-2015 1/4, 01-04-2015 0/2, 07-04-2015 0/0, 10-04-2015 2/1, 12-04-2016 4/0, 24-04-2016 0/1, 12-05-2016 0/0, 13-05-2016 0/1
+main without each date: 16-04-2014 1.12, 24-04-2014 1.12, 29-04-2014 1.12, 02-03-2015 1.38, 19-03-2015 1.19, 26-03-2015 1.03, 31-03-2015 1.20, 01-04-2015 1.19, 07-04-2015 1.12, 10-04-2015 1.03, 12-04-2016 0.88, 24-04-2016 1.15, 12-05-2016 1.12, 13-05-2016 1.15
+listener is the wearer: centre 13 beside 27 crowding 0.96
+listener is another whale: centre 6 beside 7 crowding 1.71
+time reversed: main 0.62, vacant 0.72, all 1.08
+another interval of the same whale, main: 0.94 (0.49 to 1.54), as high 0.260
+another interval of the same whale, vacant: 1.07 (0.73 to 1.56), as high 0.068
+another interval of the same whale, all: 1.15 (0.96 to 1.37), as high 0.728
+birth 2023, main    rounds 452  centre 53  beside 98  crowding 1.08  slid 0.98 (0.66 to 1.43)  p 0.333
+birth 2023, vacant  rounds 663  centre 107  beside 205  crowding 1.04  slid 1.02 (0.75 to 1.34)  p 0.423
+birth 2023, all     rounds 4003  centre 424  beside 766  crowding 1.11  slid 1.01 (0.86 to 1.14)  p 0.075

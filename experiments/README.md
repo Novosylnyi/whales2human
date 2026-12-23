@@ -45648,3 +45648,19 @@ python3 -I experiments/descent-beat/recount.py clall.txt ListOfTagsUsed.txt
 
 Two files of [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) are needed and stay outside this repository. Expect a forecast error of 182.0 → 189.6 m on set A and 112.1 → 120.7 m on set B.
 
+## Foreseen starts
+
+[Result](../theories/failed/foreseen-start.md) · [Plan](foreseen-start/plan.md) · [Output](foreseen-start/output.txt) · [Made-up whales](foreseen-start/worlds.txt) · [After the score](foreseen-start/after.txt) · [Second program](foreseen-start/check.txt)
+
+`DIR` holds `S19A/dswp-2014-2016-retagged-maor-2025.csv` ([S19A](../SOURCES.md#s19a-retagged-deployment)) and `S01/DominicaCodas.csv` ([S01](../SOURCES.md#s01-dominica-dialogues)). `XLSX` is the first supplementary workbook of [S05](../SOURCES.md#s05-birth-encounter). The program checks their SHA-256. Python 3.12 or later with numpy, and openpyxl for the workbook.
+
+```sh
+python3 -I experiments/foreseen-start/score.py --test
+python3 -I experiments/foreseen-start/score.py DIR --worlds
+python3 -I experiments/foreseen-start/score.py DIR --score
+python3 -I experiments/foreseen-start/score.py --birth XLSX
+python3 -I experiments/foreseen-start/after.py DIR
+python3 -I experiments/foreseen-start/check.py DIR
+```
+
+Expect **288 rounds, 19 starts at the due time and 34 beside it, crowding 1.12, p .18**, and joint starts at 2.42 times chance on the beat and 2.39 off it. Each command takes about a minute or less on four cores.

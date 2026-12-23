@@ -1,0 +1,36 @@
+1. Other limits, main set (planned: centre .25, beside to .75, empty 1.5, B due .75, active 15)
+   CENTRE 0.15: rounds 288, 10 and 43, crowding 0.93
+   CENTRE 0.35: rounds 288, 28 and 25, crowding 1.28
+   VACANT 1.0: rounds 392, 22 and 44, crowding 1.00
+   VACANT 2.0: rounds 218, 17 and 30, crowding 1.13
+   DUE 0.5: rounds 322, 22 and 46, crowding 0.96
+   DUE 1.0: rounds 272, 18 and 28, crowding 1.29
+   ACTIVE 10.0: rounds 250, 19 and 31, crowding 1.23
+   ACTIVE 30.0: rounds 334, 21 and 37, crowding 1.14
+   PMAX 8.0: rounds 245, 17 and 30, crowding 1.13
+   PMAX 20.0: rounds 328, 20 and 37, crowding 1.08
+2. Due time from the mean of A's last two intervals
+   main 1.10 (16/29), vacant 1.33 (38/57), all 1.08 (171/317)
+3. Starts of B by distance from the due time, main set, quarter seconds from -1.5 to 1.5
+   12 12 15 7 7 5 14 9 11 9 14 10
+4. Joint starts (within .15 s) by whether A kept its own last interval within .25 s
+   A on time: 48 joint, 19.9 expected, ratio 2.42
+   A off: 131 joint, 54.7 expected, ratio 2.39
+   A no history: 53 joint, 22.6 expected, ratio 2.35
+   on time over off, dates redrawn: 0.80 to 1.31
+5. Forward against backward crowding, 1,000 slid worlds
+   main: 1.12 forward, 0.62 backward, one-sided p 0.093
+   vacant: 1.42 forward, 0.72 backward, one-sided p 0.017
+6. Made-up whales: worlds with crowding no higher than the real one, and check 4 on them (300 worlds)
+   none 0%, spread 0.1: crowding as low 0.853; on time 1.08, off 1.08, on over off 1.00 (0.55 to 1.68), as low as the real 1.01: 0.523
+   together 20%, spread 0.1: crowding as low 0.843; on time 2.08, off 2.54, on over off 0.81 (0.52 to 1.20), as low as the real 1.01: 0.863
+   foresee 100%, spread 0.1: crowding as low 0.000; on time 4.30, off 1.47, on over off 2.93 (2.09 to 4.14), as low as the real 1.01: 0.000
+   foresee 50%, spread 0.1: crowding as low 0.000; on time 3.21, off 1.35, on over off 2.39 (1.67 to 3.46), as low as the real 1.01: 0.000
+   foresee 30%, spread 0.1: crowding as low 0.000; on time 2.48, off 1.26, on over off 1.97 (1.37 to 2.79), as low as the real 1.01: 0.000
+   foresee 20%, spread 0.1: crowding as low 0.003; on time 1.99, off 1.18, on over off 1.71 (1.13 to 2.52), as low as the real 1.01: 0.003
+   foresee 10%, spread 0.1: crowding as low 0.193; on time 1.54, off 1.14, on over off 1.38 (0.85 to 1.98), as low as the real 1.01: 0.110
+   foresee 100%, spread 0.2: crowding as low 0.000; on time 3.45, off 1.46, on over off 2.37 (1.58 to 3.46), as low as the real 1.01: 0.000
+   foresee 50%, spread 0.2: crowding as low 0.007; on time 2.64, off 1.36, on over off 1.93 (1.24 to 2.76), as low as the real 1.01: 0.003
+   foresee 30%, spread 0.2: crowding as low 0.033; on time 2.11, off 1.28, on over off 1.68 (1.10 to 2.42), as low as the real 1.01: 0.007
+   foresee 20%, spread 0.2: crowding as low 0.153; on time 1.76, off 1.20, on over off 1.46 (0.92 to 2.19), as low as the real 1.01: 0.047
+   foresee 10%, spread 0.2: crowding as low 0.343; on time 1.41, off 1.15, on over off 1.23 (0.78 to 1.84), as low as the real 1.01: 0.217

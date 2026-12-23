@@ -1,0 +1,7 @@
+14 dates, 65 stretches, 116 joint starts
+main    rounds 288 centre 19 beside 34 crowding 1.12
+vacant  rounds 406 centre 51 beside 72 crowding 1.42
+all     rounds 1519 centre 188 beside 345 crowding 1.09
+main    slid 0.81 (0.40 to 1.50), p 0.163
+vacant  slid 1.01 (0.64 to 1.53), p 0.063
+all     slid 1.01 (0.78 to 1.29), p 0.282

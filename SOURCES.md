@@ -1925,6 +1925,8 @@ The paper's contribution statement credits Shane Gero and the Dominica Sperm Wha
 
 - [T-1099](theories/failed/last-round.md) reads `codaNUM2018` and `Date` from `DominicaCodas.csv` to date the S19A tags, through #1085's script.
 
+[T-NEW](theories/failed/foreseen-start.md) uses only `codaNUM2018` and `Date` of `DominicaCodas.csv`, to date the S19A tags.
+
 ## S02 Pacific codas
 
 **Taylor A. Hersh, Shane Gero, Luke Rendell, Maurício Cantor, Lindy Weilgart and colleagues**, including the Pacific field and archive teams credited in [Evidence from sperm whale clans of symbolic marking in non-human cultures](https://doi.org/10.1073/pnas.2201692119), *PNAS* (2022). See the [complete author and contributor list](https://pmc.ncbi.nlm.nih.gov/articles/PMC9478646/).
@@ -2033,6 +2035,8 @@ Export the active sheet after the title. Same file as
 [T03](theories/current/birth-layers.md) checks an exact CSV export
 from row two onward and compares gaps using TfS, SegmentWhale,
 Recording and 39 interval fields. Same annotations and terms.
+
+[T-NEW](theories/failed/foreseen-start.md) reuses the first supplementary workbook (recording, whale number, start, gaps) as a secondary check on due times. Callers are those of the program. No rows redistributed.
 
 [T-320](theories/failed/age-distance.md) reuses Aluma et al. (2026),
 [family history, Figure 2 and post-birth timeline](https://pmc.ncbi.nlm.nih.gov/articles/PMC13022504/#Fig2)
@@ -2439,6 +2443,8 @@ The [IDcall OSF deposit](https://osf.io/5fter/) supplies [`IDcallR_SpermWhaleCod
 [T-1317](theories/failed/unanswered.md) reuses `Focal`, `TsTo`, `Duration`, `Date`, the click intervals and `Bout` on all tags except sw133b. It reads `Bout` as a running number of coda bouts within a deployment, because it rises in clock order on every tag, and treats a missing number as a hole. The authors do not document this. This adds no independent observations.
 
 [T-1832](theories/failed/type-change-turn.md) reuses `Focal`, `Whale`, `REC`, `TsTo`, the click intervals and the authors' `guy_coda_type` labels on one tag for each of 14 dates, without sw133b, to ask whether an unexpected change of type by another voice forecasts the wearer as the next to call. The type labels are taken as given. This adds no independent observations.
+
+[T-NEW](theories/failed/foreseen-start.md) reuses `Focal`, `Whale`, `TsTo` and the click intervals on one tag for each of 14 dates, without sw133b, to ask if a whale calls when another's next call is due. This adds no independent observations.
 
 [T-866](theories/failed/omnibus-voices.md) reuses the `Focal` flag, REC, start times and click intervals on all tags except sw133b to forecast wearer coda starts from other-voice codas. This adds no independent observations.
 

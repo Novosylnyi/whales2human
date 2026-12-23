@@ -361,9 +361,8 @@ def score_birth(path, n):
 def test():
     # A calls every 4 s and misses 20; B once calls at 20 and once at 30.
     cl = (0.0, 60.0, {"w": [4., 8, 12, 16, 24, 28], "oX": [1., 5.5, 14.5, 20.1, 25.5, 30.]})
-    got = [(round(e, 1), v, d) for B, e, v, d, q in rounds(cl) if B == "oX"]
-    assert got == [(12., False, False), (16., False, False), (20., True, False), (40., True, False),
-                   (32., True, False)] or len(got) == 5, got
+    got = [(round(e, 1), v) for B, e, v, d, q in rounds(cl) if B == "oX"]
+    assert got == [(12, False), (16, False), (20, True), (32, True), (32, True)], got
     c = count([cl], role="o")["vacant"]
     assert c[1] == 1, c
     assert joint([(0, 9, {"w": [1., 5.], "oX": [1.1, 5.2]})]) == 1

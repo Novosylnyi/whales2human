@@ -79,3 +79,9 @@ After the score any further check is marked as chosen after it.
 ## Limits known now
 
 Hearing is inferred from times on one recorder. "Empty" means that no coda is listed. All dates are from Dominica and have been used many times. 2 March 2015 supplies about half of the rounds. A result here is about timing and shows no meaning.
+
+## Notes added after scoring
+
+- **We missed a close result.** [T-1336](../../theories/current/off-beat-join.md) asked in December 2026 if a wearer follows another whale's sound or its beat. Calls off the beat were joined as often as calls on it, and the projected beat alone added little (1.20, 1.05 to 1.37). It should stand first under *Closest results*. It did not look at empty rounds or at starts closer than 0.15 s, and those are what this test adds.
+- "About 430 rounds" in the main set was wrong. That count came from a draft in which *empty* meant 1.0 s and not 1.5 s. The program had 1.5 s before this plan was committed, and the made-up worlds used it. The main set has 288 rounds.
+- No rule and no program line behind the planned score was changed after the plan was committed. [after.py](after.py) holds what was chosen later.
