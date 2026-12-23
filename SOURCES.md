@@ -2456,7 +2456,7 @@ The [IDcall OSF deposit](https://osf.io/5fter/) supplies [`IDcallR_SpermWhaleCod
 
 [T-1832](theories/failed/type-change-turn.md) reuses `Focal`, `Whale`, `REC`, `TsTo`, the click intervals and the authors' `guy_coda_type` labels on one tag for each of 14 dates, without sw133b, to ask whether an unexpected change of type by another voice forecasts the wearer as the next to call. The type labels are taken as given. This adds no independent observations.
 
-[T-NEW](theories/failed/foreseen-start.md) reuses `Focal`, `Whale`, `TsTo` and the click intervals on one tag for each of 14 dates, without sw133b, to ask if a whale calls when another's next call is due. This adds no independent observations.
+[T-NEW](theories/failed/foreseen-start.md) reuses `Focal`, `Whale`, `TsTo` and the click intervals on one tag for each of 14 dates, without sw133b, to ask if a whale calls when another's next call is due. [Its side check](experiments/joint-start-labels/result.md) also uses the pulse intervals `IPI1` to `IPI40`. This adds no independent observations.
 
 [T-866](theories/failed/omnibus-voices.md) reuses the `Focal` flag, REC, start times and click intervals on all tags except sw133b to forecast wearer coda starts from other-voice codas. This adds no independent observations.
 

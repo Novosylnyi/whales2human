@@ -42,6 +42,8 @@ If foreseeing made the joint starts, they should gather where A was predictable.
 
 On over off is 1.01 (0.80 to 1.31, dates redrawn). Made-up whales that aim 20% of their nearby calls give 1.71 (1.13 to 2.52), and only 0.3% of those worlds are as low as the real one. Each pair counts twice here, once with each whale as A.
 
+**Are these pairs two whales at all?** One coda listed twice, or split between two labels, would sit on and off the beat alike and could hide foreseeing. A [separate check with its own plan](../../experiments/joint-start-labels/result.md) compared the pulse intervals inside the clicks, which depend on the size of the head. Its planned verdict is *undecided*, because one of its two tests failed its own control. The other held: pairs with clearly different voices start together 2.45 times as often as chance (1.74 to 4.20). In those pairs alone the table above looks the same, 2.57 on the beat and 2.53 off it ([voices.txt](../../experiments/foreseen-start/voices.txt), 73 pairs seen from either whale). The on over off range is wide there, 0.53 to 1.73.
+
 **This repeats [T-1336](../current/off-beat-join.md) by another route.** That page found that a wearer joins calls off the beat as often as calls on it, in the second after a call. **We missed it when planning.** New here are the starts too fast for a reaction and the rounds in which nobody called.
 
 ## Trying to break it
@@ -68,7 +70,7 @@ A [second program](../../experiments/foreseen-start/check.py) with no shared cod
 - **Only one way to foresee is tested:** from A's last interval, or its last two. A whale may read breathing, movement or the sonar clicks of the other.
 - **"Empty" means that no coda is listed.** A faint call may be missing. That would hide foreseeing only if A did call on time.
 - Hearing is inferred from one recorder. All dates are from Dominica and have been searched many times. 2 March 2015 gives 26 of the 53 starts in the main set.
-- [T-2357](https://github.com/DenisSergeevitch/whales2human/pull/2357) could not find the surplus of joint starts in May 2018, in 2022–23 or at the birth. It may belong to these tables. Then this page explains what it is not in these tables only.
+- [T-2357](https://github.com/DenisSergeevitch/whales2human/pull/2357) could not find the surplus of joint starts in May 2018, in 2022–23 or at the birth. It may belong to these tables, for example if annotators marked close pairs more readily. Then this page explains what it is not in these tables only.
 - Timing only. It shows no meaning and no cause. No progress check moves.
 
 ## What is left, and the next test

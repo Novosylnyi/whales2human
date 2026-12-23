@@ -1,0 +1,4 @@
+all pairs: on 48 / 19.9 = 2.41, off 131 / 54.7 = 2.39, none 53 / 22.1 = 2.40; on over off 1.01 (0.82 to 1.32)
+not echo-like: on 42 / 18.7 = 2.24, off 114 / 51.2 = 2.23, none 48 / 20.9 = 2.30; on over off 1.01 (0.81 to 1.35)
+voices more than 0.042 ms apart, not echo-like: on 38 / 15.1 = 2.51, off 104 / 42.2 = 2.46, none 44 / 17.6 = 2.50; on over off 1.02 (0.79 to 1.48)
+clear voices more than 0.10 ms apart, not echo-like: on 20 / 7.8 = 2.57, off 53 / 20.9 = 2.53, none 19 / 8.9 = 2.14; on over off 1.01 (0.53 to 1.73)

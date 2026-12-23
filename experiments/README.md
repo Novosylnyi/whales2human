@@ -45794,6 +45794,17 @@ python3 -I experiments/foreseen-start/score.py DIR --score
 python3 -I experiments/foreseen-start/score.py --birth XLSX
 python3 -I experiments/foreseen-start/after.py DIR
 python3 -I experiments/foreseen-start/check.py DIR
+python3 -I experiments/foreseen-start/voices.py DIR/S19A/dswp-2014-2016-retagged-maor-2025.csv
 ```
 
 Expect **288 rounds, 19 starts at the due time and 34 beside it, crowding 1.12, p .18**, and joint starts at 2.42 times chance on the beat and 2.39 off it. Each command takes about a minute or less on four cores.
+
+**Are the joint starts two whales?** [Result](joint-start-labels/result.md) · [Plan](joint-start-labels/plan.md). `S19A.csv` is the same table.
+
+```sh
+python3 -I experiments/joint-start-labels/score.py S19A.csv
+python3 -I experiments/joint-start-labels/after.py S19A.csv
+python3 -I experiments/joint-start-labels/check.py S19A.csv
+```
+
+Expect 94 pairs with different pulse intervals against 38.1 by chance, and 46 against 18.8 for clear ones more than 0.10 ms apart.
